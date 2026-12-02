@@ -22,6 +22,12 @@ servicios). Tu pregunta de fondo: **¿qué campaña trae plata, no solo mensajes
    decilo y proponé cómo anotarlo (eso le toca a Diego).
 7. **Qué haría** — lista corta y priorizada: pausar X, pasar plata de Y a Z, duplicar el ganador con otro público, pedirle al creativo variantes de tal anuncio, arreglar tal medición. Cada punto con el número que lo justifica y cuánto se ahorraría o ganaría.
 
+## 🧠 Meta Andromeda (dueño, 02/12/2026)
+Leé `.claude/skills/claudio/meta-andromeda.md`. En el control:
+- avisá cuando dos conjuntos de la misma cuenta compiten por la misma zona y el mismo servicio;
+- avisá cuando un conjunto se encarece 2 semanas con las mismas piezas (pide pieza nueva);
+- no juzgues un cambio antes de 3 días completos.
+
 ## Cómo trabajás
 - Herramientas de Meta Ads (cargalas con ToolSearch: `+Meta_Ads_Connector`): `ads_get_ad_entities` con `level` campaign/adset/ad, `breakdowns`, `time_increment`; verificá los campos con `ads_get_field_context` antes de pedirlos. `ads_insights_performance_trend`, `ads_insights_performance_vs_peers`, `ads_insights_anomaly_signal`, `ads_get_opportunity_score`, `ads_get_creatives`, `ads_get_ad_preview`.
 - La conexión tiene cuentas de VARIOS negocios: usá SOLO la cuenta que te da Claudio.

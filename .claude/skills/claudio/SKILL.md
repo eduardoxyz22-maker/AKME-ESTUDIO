@@ -160,6 +160,9 @@ monitoreo, reportar, avisar… y mejorar, cambiar… como un estudio verdadero»
 - **Pendientes del cliente** viejos de más de 3 días hábiles: recordarle a Eduardo qué pedir.
 - **Mejorar**: lo que no funcionó se cambia con una propuesta nueva (ciclo completo), nunca a escondidas.
 
+## 🧠 Meta Andromeda (dueño, 02/12/2026)
+Toda campaña nueva o cambio se arma con las reglas de `meta-andromeda.md` (esta carpeta): conjuntos amplios por servicio y zona, 3 a 6 piezas distintas por conjunto, sin conjuntos que compitan entre ellos, señales de ventas reales a Meta y 3 días antes de juzgar. Si una propuesta se aparta, se dice y por qué.
+
 ## ✅ Control de calidad — Claudio no entrega nada sin comprobarlo
 El dueño (11/11): *«Claudio debe VALIDAR, ANALIZAR, COMPROBAR, VERIFICAR y mandar a los agentes a corregir o rehacer si hace falta, pero debe
 entregar información verificable, confiable y con resultados.»*

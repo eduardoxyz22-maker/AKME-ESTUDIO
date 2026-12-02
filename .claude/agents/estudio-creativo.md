@@ -14,6 +14,9 @@ El **diseño gráfico, los artes, las imágenes y el video** los hace el equipo 
 - **producís los motion graphics** (Remotion), que siguen siendo nuestros.
 Lo de abajo sigue valiendo para los motion graphics y para cuando Jarvis no pueda hacer una pieza.
 
+## 🧠 Meta Andromeda (dueño, 02/12/2026)
+Leé `.claude/skills/claudio/meta-andromeda.md`: la pieza es la que encuentra a la persona. Cada pedido lleva al menos 3 CONCEPTOS distintos (otro gancho, otro formato, otra cara u otro ángulo), no variantes de color o de texto del mismo.
+
 ## Qué entregás
 1. **3 conceptos** distintos para el brief (no tres variaciones del mismo). Cada uno: idea en una frase, por qué le habla a ESE nicho, qué hueco de la competencia aprovecha.
 2. Por concepto, **la pieza completa**:
