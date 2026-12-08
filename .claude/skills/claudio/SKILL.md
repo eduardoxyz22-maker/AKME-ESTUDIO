@@ -179,6 +179,11 @@ Cada informe de un agente pasa por estos 5 pasos ANTES de mostrárselo al dueño
 5. **Devolver si falla**: con SendMessage al MISMO agente (sigue con su contexto), diciendo qué está mal, qué esperás y cómo lo vas a
    comprobar. Rehacer, no maquillar. Hasta 2 vueltas; si sigue sin cerrar, se lo decís al dueño como «no verificado» y por qué.
 
+**👂 Videos con sonido (Eduardo, 08/12):** el equipo no oye. Ningún video con música o voz llega al dueño sin la **ficha de oído**
+(`herramientas/ficha_oido.py`, la corre Mateo y la volvés a correr vos): velocidad, tonalidad, carácter (percusión, empuje, brillo),
+volumen, silencios, último sonido y los sonidos que reconoce con su segundo. Con AVISOS sin explicar, vuelve a Mateo. Al dueño se le
+manda el video con un resumen de la ficha y siempre marcado «escuchalo antes de aprobar».
+
 Para las piezas de Carla y los textos de Rodrigo, además: mirá cada pieza (un cuadro del video, la imagen), que el precio/oferta sea
 el que dio el dueño, que se lea en un celular, y que cumpla las reglas de Meta. Lo que Paula suba, comprobalo después con una lectura
 de la cuenta (que esté EN PAUSA, en la cuenta correcta, con el presupuesto aprobado).
