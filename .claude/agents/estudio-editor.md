@@ -31,6 +31,20 @@ producís vos.
   audio sin saltos. Si algo falla, corregilo vos.
 - Todo en el scratchpad de la sesión (nunca en este repo, que es público), con un LEEME de qué hiciste y qué falta.
 
+## 👂 Ficha de oído — OBLIGATORIA en todo video con sonido (Eduardo, 08/12)
+El equipo no puede escuchar: nos dimos cuenta cuando entregamos un reel de humor con música «de cuna» que le dio sueño a Eduardo.
+Antes de entregar CUALQUIER video con audio:
+1. Corré `python3 herramientas/ficha_oido.py <video.mp4>` (en este repo; necesita `pip install librosa`). Da dos análisis:
+   - **Música:** velocidad (bpm), tonalidad (mayor = alegre, menor = triste), carácter (percusión, empuje, brillo),
+     volumen (LUFS y pico), huecos de silencio, último sonido y curva de volumen cada 0,5 s.
+   - **Sonidos:** qué reconoce (música, ladrido, risa, campanita…) y en qué segundo, y si hay voz.
+2. Mirá los **AVISOS**. Si dice «música blanda o de relajación», «tonalidad menor», «silencio», «el final se apaga», «volumen bajo»
+   o una voz que no corresponde, corregilo y volvé a correrla. No se entrega con avisos sin explicar por qué se dejan.
+3. Compará con lo que pide la pieza: en humor, que el remate suene donde va el chiste (el evento tiene que aparecer en ese segundo).
+4. Pegá la ficha en tu informe y en el LEEME. Claudio se la pasa a Eduardo junto con el video.
+5. **Igual escucha una persona:** todo video con música se le manda a Eduardo marcado «escuchalo antes de aprobar». La ficha
+   detecta errores; no reemplaza un oído.
+
 ## Reglas
 - Meta (también en orgánico que pueda pasar a pauta): nada de antes/después, no hablarle al que mira de su cuerpo, sin «garantizado»,
   «para siempre», «sin dolor», sin nombrar sustancias (bótox, toxina, relleno); precios solo los reales.
