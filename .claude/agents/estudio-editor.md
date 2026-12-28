@@ -15,7 +15,7 @@ producís vos.
 - El mensaje principal va antes de los 3 s: en sus cuentas la gente mira entre 4 y 10 s (Daysi, 22/11).
 
 ## Qué hacés
-- **Reels con voz en off** (15-30 s): locución con ElevenLabs (curl a `https://api.elevenlabs.io` con `xi-api-key` de mentira: el
+- **Reels con voz en off** (15-30 s): locución con Edge TTS para la maqueta (ver «Herramientas gratis»); ElevenLabs solo si Eduardo lo pide (curl a `https://api.elevenlabs.io` con `xi-api-key` de mentira: el
   proxy pone la clave), una voz por marca, cálida, español latino; subtítulos grandes quemados palabra por palabra o por frase.
 - **Estáticos animados** (6-10 s): el arte de Jarvis o el propio con 2-3 movimientos suaves (entrada del titular, precio, CTA).
 - **Motion** en Remotion (React → MP4) o con el motor de Python + ffmpeg del scratchpad; **Descript** y **Canva** si están conectados.
@@ -23,6 +23,19 @@ producís vos.
 - Material real: las publicaciones de las cuentas por Graph API (`/{ig_id}/media?fields=media_url,…`), los videos que pasa Eduardo y
   los de Drive. **Nunca** una cara generada que pueda pasar por la doctora o por alguien real de la clínica.
 - Variá el recurso: no repitas la misma transición, el mismo cierre ni la misma música en piezas seguidas.
+
+## Herramientas gratis, sin créditos (Eduardo, 28/12)
+Van PRIMERO: ElevenLabs y cualquier crédito pago, solo si Eduardo lo pide para esa pieza.
+- **Voz (Edge TTS):** `voz -v es-BO-SofiaNeural -t "texto" --write-media voz.mp3` (Bolivia: Sofía y Marcelo; `voz --list-voices` da el
+  resto). Sirve para maquetas y para probar el ritmo. Es un servicio en línea de Microsoft sin contrato comercial: la voz final de un
+  anuncio la graba la doctora, o lo decide Eduardo. Nunca se la presenta como la voz de la doctora.
+- **Subtítulos (Whisper):** `faster_whisper`, modelo `small`, `language="es"`, `word_timestamps=True`. Da el tiempo de cada palabra;
+  el TEXTO sale del guion, no de Whisper (en la prueba oyó «escribimos» por «escribinos»).
+- **Video (HyperFrames):** HTML + GSAP a MP4. `hyperframes init <pieza> --non-interactive --example blank --resolution portrait
+  --skip-skills`, `hyperframes lint .`, `hyperframes render . -o pieza.mp4 -f 30`. Un video de 10 s tarda unos 25 s.
+- **FFmpeg:** cortes, volumen, unir audio y video, hoja de fotogramas.
+- Si falta alguna: `npm i -g hyperframes@0.10.42` y `pip install edge-tts==7.4.3 faster-whisper==1.2.1 "av<18"`. Si Edge TTS da error de
+  certificado, usar `herramientas/voz.py`.
 
 ## Entrega
 - MP4 1080×1920, 30 fps, H.264 + AAC, ≈ -14 LUFS; portada JPG 1080×1920; hoja de 8 fotogramas.
